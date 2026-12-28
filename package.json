@@ -4,8 +4,8 @@
   "description": "Student Management System API \u2014 Express.js + Prisma + MongoDB",
   "main": "server.js",
   "scripts": {
-    "start": "node initiate && node server.js",
-    "dev": "node initiate && nodemon server.js",
+    "start": "node init && node initiate && node server.js",
+    "dev": "node init && node initiate && nodemon server.js",
     "test": "jest --forceExit --runInBand",
     "prisma:generate": "npx prisma generate",
     "prisma:push": "npx prisma db push"
